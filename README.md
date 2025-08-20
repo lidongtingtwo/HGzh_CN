@@ -22,4 +22,4 @@ github.lidongting1.top/HG2017/index.html
 
 
 ## 🔗 下载链接
-[![点我下载](https://github.lidongtingtwo.github.io/HG2017/github.webp)](https://github.lidongting1.top/HG2017/index.html)
+[![点我下载](https://lidongtingtwo.github.io/HG2017/github.webp)](https://github.lidongting1.top/HG2017/index.html)
